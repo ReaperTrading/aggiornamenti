@@ -1,5 +1,5 @@
 {
  "avviso": "Reaper Bot CFD: ultima versione, firmata da Reaper Trading. © 2026 Lorenzo Teodori – Reaper Trading™. Tutti i diritti riservati.",
- "dati": "{\"canale\": \"prova\", \"del_giorno\": \"2026-12-21\", \"file\": \"solo-per-il-programma-1.1.1.dat\", \"grandezza\": 78704682, \"importante\": false, \"impronta\": \"5ae78201bfc77736314ef6bf1fb2a903f45ec110717c60101186ff3fc1863725\", \"novita\": [\"Prova dell’aggiornamento automatico: nel bot non cambia niente\"], \"prodotto\": \"Reaper Bot CFD\", \"versione\": \"1.1.1\"}",
- "firma": "b3a9af569ee91229dcb5e0995dab1d33f1b706ec987008e92d0fdb0f89b35d2625e1b391cdf6c3254cca0d72fad249f22c7b3361a2a2fe2c531d24b1e5131f05"
+ "dati": "{\"canale\": \"prova\", \"del_giorno\": \"2026-12-25\", \"file\": \"solo-per-il-programma-1.1.2.dat\", \"grandezza\": 78741748, \"importante\": false, \"impronta\": \"1a5971d6d30dfc1e7a9579beb40208cc6be183e8568aac78cb965a39873631dc\", \"novita\": [\"Per ora il bot lavora solo sui conti demo di FP Trading / FP Markets: su un altro conto non si accende e il pannello ti dice cosa fare.\", \"Nella barra «Conto del bot» i conti dove il bot non lavora sono segnati «non permesso».\", \"Licenza, impostazioni e storico restano come sono.\"], \"prodotto\": \"Reaper Bot CFD\", \"versione\": \"1.1.2\"}",
+ "firma": "459c9380f1ae9b9c2f303b032e1c9dbb72e06139e04ef1b910a0ca89472deeae6f2343e98068d16d7772b783e30a20fcaa602094cd284c763273b45832efd107"
 }
